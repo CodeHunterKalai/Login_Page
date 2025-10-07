@@ -111,10 +111,18 @@ function SignUp() {
 
           <div className="social-login text-center">
 
-            <a href="#"><i className="ms-4 fa-brands fa-apple"></i></a>
-            <a href="#"><i className="ms-4 fa-brands fa-google"></i></a>
-            <a href="#"><i className="ms-4 fa-brands fa-facebook-f"></i></a>
-            <a href="#"><i className="ms-4 fa-brands fa-x-twitter"></i></a>
+            <a href="#">
+              <i className="ms-4 fa-brands fa-apple"></i>
+            </a>
+            <a href="#">
+              <i className="ms-4 fa-brands fa-google"></i>
+            </a>
+            <a href="#">
+              <i className="ms-4 fa-brands fa-facebook-f"></i>
+            </a>
+            <a href="#">
+              <i className="ms-4 fa-brands fa-x-twitter"></i>
+            </a>
           </div>
 
           <p
